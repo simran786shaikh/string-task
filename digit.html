@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Check whether '12345' contains only digits.
+</h1>
+    <script>
+        let str = "12345";
+        let isDigit = true;
+
+        for (let i = 0; i < str.length; i++) {
+            let ch = str[i];
+            if (!(ch >= '0' && ch <= '9')) {
+                isDigit = false;
+                
+            }
+        }
+
+        console.log(isDigit);
+
+    </script>
+</body>
+
+</html>

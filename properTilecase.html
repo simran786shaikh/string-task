@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>convert 'pYtHoN prOgRaMmInG' to proper title case</h1>
+    <script>
+        let str = "pYtHoN prOgRaMmInG";
+        let result = str.toLowerCase().split(" ").map(word =>
+            word.charAt(0).toUpperCase() + word.slice(1)
+        ).join(" ");
+        console.log(result);
+    </script>
+</body>
+</html>
